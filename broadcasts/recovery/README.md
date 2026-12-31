@@ -10,6 +10,13 @@ Four provincial intelligence offices went beyond reporting seizures. They descri
 
 **Which death did each office attribute to which weapon, and on what evidence?** Request the seizure inventory, the laboratory comparison and the incident file for each attribution. None of the four notices identifies the body in the broadcast or links a seized gun to these two projectiles.
 
+The judiciary’s news agency, Mizan, described laboratory findings in two separate execution notices about cases in Karaj.
+
+* **[22 July](https://www.mizanonline.ir/fa/news/4909378/).** Mizan listed five pistols recovered from a home. It cited experts and a weapons and ammunition laboratory for the finding that the recovered weapons had been fired during the unrest in Dey 1404, the month ending on 20 January.
+* **[23 August](https://www.mizanonline.ir/fa/news/4914345/).** Mizan said technical and laboratory examinations placed the firing of a seized pistol on 8 or 9 January. The accused denied using it.
+
+Neither notice links a pistol to a particular death. **What allowed the laboratories to date the shots?** The reports should show whether investigators compared bullets or cartridge cases from particular scenes with the seized pistols.
+
 Iran’s High Council for Human Rights set out the standard for officers in its February paper No. 16 on the conduct of security forces, printed page 3 (PDF page 5), section 3, third bullet. «هر گلوله‌ای باید قابل توضیح و منطبق بر بندهای مشخص آیین‌نامه باشد» means “Every bullet must be explainable and comply with specific provisions of the regulations.” The [Ministry’s English edition](https://lahore.mfa.gov.ir/files/enLahore/newsattachment/2026022214393863076215843.pdf#page=5) reads “Each shot fired must be explainable and in accordance with specific provisions in the regulations.” Compare the [Persian edition](https://lahore.mfa.gov.ir/files/Lahore/newsattachment/2026022214194962526843571.pdf#page=5) and its [text](https://r.jina.ai/https://lahore.mfa.gov.ir/files/Lahore/newsattachment/2026022214194962526843571.pdf). The Persian PDF carries SHA-256 `45e2512e0659361651e8b726564b8e70181564e1cfe02b4befb175fdc3274278`. Compare each officer’s account with the ammunition issued, rounds returned and any examination of recovered projectiles.
 
 ## What the two broadcasts say

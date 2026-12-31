@@ -139,6 +139,10 @@ Seek the unit logs, warnings, street footage and ammunition returns. What threat
 
 **Communications.** In the same [15 January meeting](https://documents.un.org/api/symbol/access?s=S/PV.10091&l=en&t=pdf#page=23), Iran rejected concealment as a motive. The February report describes temporary internet limits imposed after alleged operational use by attackers. [Mission paragraphs 12–17](https://documents.un.org/api/symbol/access?s=A/HRC/63/61&l=en&t=pdf#page=3) describe an internet and mobile shutdown from about 8 p.m. on 8 January, partial restoration later in January and further tightening on 28 February. Paragraph 17 records that Iran had described restrictions on telecommunications as well as the internet. [Paragraph 19](https://documents.un.org/api/symbol/access?s=A/HRC/63/61&l=en&t=pdf#page=4) records injured people unable to request help. Compare the obstruction of ambulances on p. 14 with emergency call and dispatch logs.
 
+**Who could still send text messages?** On [11 January in Razavi Khorasan](https://www.mehrnews.com/news/6719367/) the blood service said internet and text outages disrupted contact with donors. On [14 January in Tehran](https://nournews.ir/fa/news/268803/) the blood service said it could neither send texts nor reach donors through social networks. Its mobile teams had reached ten hospitals. Mehr reported a [nationwide police text on 10 January](https://www.mehrnews.com/news/6718642/) and an [Intelligence Ministry text on 15 January](https://www.mehrnews.com/news/6722355/). On [17 January the judiciary’s news service](https://www.mizanonline.ir/fa/news/4877196/) reported that people could send texts again as of the previous night.
+
+Iran’s High Council for Human Rights said in [report No. 6, sections 4–5](https://lahore.mfa.gov.ir/files/enLahore/newsattachment/2026021311535741348615372.pdf#page=5) that the restrictions principally targeted certain foreign platforms and “citizens’ basic communication needs did not experience widespread disruption”. The same report [quoted the foreign minister](https://lahore.mfa.gov.ir/files/enLahore/newsattachment/2026021311535741348615372.pdf#page=8) acknowledging “serious problems”. At a [16 February briefing](https://digiato.com/iran-technology-news/internet-shutdown-takes-away-communication-authority-ict-minister-says), the communications minister said that [the Supreme National Security Council had decided to cut the internet completely](https://peivast.com/p/254727). What services did the order cover, and which senders had exemptions? A [parliamentary request under article 234](https://www.icana.ir/news/412222/) questioned the timing of the shutdown. The filing and the operators’ instructions could establish the sequence.
+
 [The Health Ministry spokesman described how staff compiled the injury figures](../clinical-records/README.md#who-fired-the-pellets-that-injured-patients-eyes). During the disruption staff took reports by telephone. Which figures, if any, did they correct after checking the hospital records?
 
 **Legal basis.** The [January account, printed p. 12](https://london.mfa.ir/files/en290/newsattachment/2026020217090512452418637.pdf#page=10) expressly discusses temporary derogation from Covenant obligations. The February version refers to temporary restrictions. [Covenant Article 4](https://treaties.un.org/doc/Publication/UNTS/Volume%20999/volume-999-I-14668-English.pdf#page=4) and [Articles 19 and 21](https://treaties.un.org/doc/Publication/UNTS/Volume%20999/volume-999-I-14668-English.pdf#page=8) address different mechanisms. The wording does not establish whether Iran formally invoked a derogation.
@@ -308,7 +312,13 @@ The Ministry includes children, women, passers-by and protesters among the dead.
 
 **[Arrests, weapons and links to foreign services](https://digitallibrary.un.org/record/4110961/files/A_80_717--S_2026_363-EN.pdf#page=27)**
 
-The final two sentences repeat substantially the same assertion of foreign direction. The page gives no intercepted instruction or supporting case file. The Intelligence Ministry notice reproduced by Tasnim on 14 January, item 9, describes the seizure of one rifle and 250 rounds. The report describes multiple rifles stockpiled. Seek a full seizure record. A single reported recovery leaves the wider inventory open.
+The last two sentences repeat the claim that investigators established foreign instructions and operational links “beyond doubt”. Page 27 identifies no particular instruction or case file.
+
+**Iran’s foreign minister said the government had a recording.** In [remarks to diplomats and UN representatives on 12 January, printed pages 46–47](https://london.mfa.ir/files/en290/newsattachment/2026020217090512452418637.pdf#page=44), Abbas Araghchi said, “We possess recorded audio evidence”. The instruction he quoted told the recipient to fire into the crowd, target police if possible and otherwise shoot civilians to raise the death toll.
+
+Which recording did Araghchi mean? The full exchange, the record of its acquisition and the evidence identifying the speakers could establish who gave the instruction and to whom. A link to a specific shooting would require the time, place and incident file.
+
+The Intelligence Ministry notice reproduced by Tasnim on 14 January, item 9, describes the seizure of one rifle and 250 rounds. The report describes multiple rifles stockpiled. Seek a full seizure record. A single reported recovery leaves the wider inventory open.
 
 ## Page 28
 
@@ -362,9 +372,9 @@ The page then describes attacks on police. It refers to hundreds targeted. [Miss
 
 ## Page 31
 
-**What the three stills can show**
+**Two of the three pictures match footage published by Tasnim.** The white car on the left appears at [00:11.4](https://newsmediab.tasnimmedia.com/Tasnim/Uploaded/Video/1404/10/24/1404102409542725135340554.mp4#t=11.4) in a [video Tasnim published on 14 January](https://www.tasnimnews.ir/fa/news/1404/10/24/3493905/). The opening label identifies Fardis and gives the date as 18 Dey 1404 (8 January 2026). The picture on the right matches [00:07.95](https://newsmediab.tasnimmedia.com/Tasnim/Uploaded/Video/1404/10/17/1404101721592483135294803.mp4#t=7.95) in [Tasnim’s 7 January report from Lordegan](https://www.tasnimnews.ir/fa/news/1404/10/17/3490661/). Tasnim reported gunfire in both places.
 
-The caption identifies both the people firing and their intended targets. The stills alone cannot establish those identities, the direction and timing of the shots or a connection to the deaths listed below. Seek the full sequences and compare location, timing and injury evidence separately for each incident. [Mission paragraph 29](https://documents.un.org/api/symbol/access?s=A/HRC/63/61&l=en&t=pdf#page=5) is relevant to the possibility of violence by protesters, without authenticating these frames.
+The [caption on page 31](https://digitallibrary.un.org/record/4110961/files/A_80_717--S_2026_363-EN.pdf#page=31) gives no location. The text below it describes eight deaths in four other cities, Boroujerd, Khorramabad, Mashhad and Kalaleh. Which incidents did the recordings document? Compare the camera originals with local incident and injury records. [Mission paragraph 29](https://documents.un.org/api/symbol/access?s=A/HRC/63/61&l=en&t=pdf#page=5) is relevant to the possibility of violence by protesters, without authenticating these frames.
 
 ## Page 32
 

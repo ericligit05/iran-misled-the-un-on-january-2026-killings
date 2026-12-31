@@ -23,6 +23,21 @@ The experts described reports from one protest period. Their figure cannot estab
 
 To check the annex, select the English Word file in the treaty database. Read Question 4(a) through the start of 4(b). The heading says January 2025, but the text dates the events to Dey 1404 and expressly identifies January 2026.
 
+## Which deaths did Iran include in the 623?
+
+Iran’s [reply to the Committee, paragraph 106](https://documents.un.org/api/symbol/access?s=CRC/C/IRN/RQ/5-6&l=en&t=pdf#page=19), counted 393 children under 18 among 4,684 people reported killed in two wars through September 2026. In November, two Iranian diplomats described the same wars. Both reported more than 5,000 deaths, including 251 women. **One reported 254 children, the other 623.**
+
+<img src="figures.jpg" width="620" alt="Iran’s statement to the Security Council on 13 November listed 254 children. Its statement in Vienna on 23 November listed 623. The Martyrs Foundation included the January events in its count that day.">
+
+* **13 November, New York.** [Security Council, S/PV.10271, page 24](https://documents.un.org/doc/undoc/pro/n26/299/37/pdf/n2629937.pdf#page=24). Iran’s representative dates the wars to 13 June 2025 and 28 February 2026.
+* **23 November, Vienna.** [Iran’s written statement to the Industrial Development Board of the UN Industrial Development Organization, pages 3–4](https://downloads.unido.org/ot/43/60/43603746/Iran%20%28Islamic%20Republic%20of%29%20item%2003.pdf#page=3), specifies June 2025 and February to April 2026. The [meeting record](https://downloads.unido.org/ot/43/52/43528172/IDB.54_Journal%20No.2.pdf#page=7) places Iran under item 3 at the second plenary. The [transcript at 1:39:16](https://transcripts.un.org/en/asset/k10/k102mr3k09) also gives 623.
+
+On 23 November [Iran’s Martyrs Foundation, item 64189](https://www.isaar.ir/اخبار/شهادت-۶۲۳-کودک-در-جنگ-های-۱۲-و-۴۰-روزه), published a video caption that put 623 children in a wider total. The headline mentions two wars. The first sentence adds **«و حادثه دی ماه»**, “and the incident in Dey”. Dey ran from 22 December 2025 to 20 January 2026. The Foundation’s president counted 623 children among nearly 7,200 people recognised as martyrs. [IRNA’s caption on 22 November](https://t.me/irna_1313/476752) has the same wording.
+
+[The Vice President for Women and Family Affairs, 23 November](https://women.gov.ir/detail/20039), also listed the 12-day war, the events in Dey and the Ramadan war. Her office reported more than 6,500 deaths and **about** 623 children among those who died in those events.
+
+**Which children did Iran count in each war and which in the protests?** The Committee could ask for separate tables by event, age at death and verification date. The two figures of 623 do not establish that the offices used the same list. Subtracting 393 would not give the January toll.
+
 ## Iran omitted all six references to the protests in four statements
 
 We checked [ten other statements](record.md) in the same section of the report, apart from the [Mission’s statement of 4 March](../README.md). Four mentioned the protests. Iran omitted all six passages that did so, including the one about children.

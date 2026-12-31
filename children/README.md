@@ -1,50 +1,58 @@
-# Iran removed two names on lists of children killed in January
+# Iran removed two pupils’ names from its list of January deaths
 
-[Child recruitment and checkpoint duty](patrols/README.md) concerns a separate request for three years of figures from the UN Committee on the Rights of the Child.
+On 1 February 2026, the President’s Office published its list of people killed in the January protests. **Two names on that list also appear in [pupil profiles published by the teachers’ coordinating council](teachers.md). Both names disappeared from the revision on 3 February.** One name is visible on a memorial portrait in a film the Martyrs Foundation released on 31 January.
 
-**Each of 159 full Persian names on Iran Human Rights’ list of 281 children occurs once in the President’s Office spreadsheet.** The spreadsheet gives no ages. In [six collections](METHOD.md), we found records giving an adult age for 18 of the 159 names. [Isfahan’s municipal records](municipal/README.md) give adult ages for two names, one already among the 18. Check dates of birth against the civil register to distinguish namesakes from conflicting ages.
+Iran Human Rights and the Human Rights Activists News Agency (HRANA) both list the pupils among the children killed in the protests. In each case, two entries in the first government file shared the last six digits of a national ID. The revision dropped all four entries.
 
-*Faraz* published 19 names removed from the first list on 17 February (article 111489). Two appear on Iran Human Rights’ November list of children. [The same two names disappear in a second comparison using teachers’ records.](teachers.md) Of 37 profile names in the first file, 35 remained.
+[How the lists changed](#how-the-lists-changed) · [Child death tolls](#how-many-children-did-security-forces-kill) · [Patrols and checkpoints](#whose-age-did-officials-check) · [Detention](#did-any-pupils-remain-in-detention-on-17-february) · [Legal representation](#who-could-represent-a-child-before-questioning)
 
-**One pupil went in the opposite direction.** Two January reports describe a pupil missing from the first list. The revised list gives the same name. The father’s name agrees with a municipal record giving an age of 17. [Check the pupil and 12 other municipal matches](municipal/README.md)
+<a href="../register/README.md#how-the-lists-changed"><img src="../exhibits/plate-09.jpg" width="680" alt="Two names on lists of children killed in the protests appeared on Iran’s first national death list. Each belonged to a pair of entries with the same six ID digits. The revision dropped all four entries."></a>
 
-Iran’s first notice of 1 February 2026 (Office of the President, 163429) says the Legal Medicine Organization prepared the names and officials checked them against the civil registration system. The [3 February notice](https://president.ir/fa/163442) describes a corrected list. Both announcements exceed the corresponding spreadsheet’s data rows by one.
+## A report of state gunfire preceded publication of the first list
+
+A report dated 29 January named a 16-year-old pupil and said government forces shot him from behind on 9 January. That name appeared in the first file. A different name with a different father shared its last six ID digits. The revision kept neither name.
+
+On 5 February Hengaw gave a shorter surname and the same age, district, date and direction of fire. **It said the body was identified and collected at Kahrizak on 10 January.** The shorter name matches the beginning of only one full name in the first list and none in the revision. HRANA reports 8 January as the date of death. The accounts may share a source.
+
+The intake and release records for 10 January could connect the body code and full national ID to the original entries. What do the records say about the shooting?
+
+Sources for confidential review include the two presidential files, the 29 January account, Hengaw’s 5 February report and HRANA’s *The Crimson Winter*. The case references are held separately to protect the child’s identity.
+
+## The Martyrs Foundation visited a family before the first list appeared
+
+On 31 January the Martyrs Foundation in Tehran posted footage of officials visiting bereaved families. In the second case, the accompanying article spells the pupil’s name differently from the memorial portrait visible at 00:02.80. **All 21 letters on the portrait match a name in two rows of the 1 February list.** Both rows give the same last six ID digits. Only one gives the father’s name.
+
+The 3 February list contains neither the full name nor the six digits. Even the last four digits, which the Education Ministry [later said it was checking](municipal/README.md), appear nowhere in that file. What do the correction records say about the removal of the name?
+
+Teachers’ records identify a pupil. A photograph of a gravestone bearing the same father’s name gives dates that put him at 15. Iran Human Rights reports 17 and gives a date of death one day later. Both place him under 18. Compare the Foundation’s visit log and the civil register with the school records. The film’s embedded edit history identifies the source shot as MVI_0398.MP4, from 14.18 to 17.08 seconds. The film and photograph are available for confidential review.
+
+In [its 18 February reply to UN experts, PDF p. 3](https://spcommreports.ohchr.org/TMResultsBase/DownLoadFile?gId=39605#page=3), Iran said the authorities had published every name and denied that children’s deaths resulted from government policy or practice. **Why did both names disappear from the corrected list? Did the authorities count the pupils among the 3,117 dead and investigate their deaths?**
+
+## How the lists changed
+
+On 17 February, *Faraz* published 19 names present in the 1 February list and absent on 3 February (article 111489). Two appear on Iran Human Rights’ November list of children. [We also checked the names in 86 child profiles published by the teachers’ coordinating council.](teachers.md) Of those, 37 appeared in the first file and 35 remained in the revision. The same two names disappeared.
+
+Iran’s first notice of 1 February 2026 (Office of the President, 163429) says the Legal Medicine Organization prepared the names and officials checked them against the civil registration system. The [3 February notice](https://president.ir/fa/163442) describes a corrected list. Each notice announces one more person than there are rows of data in the corresponding file. We compared both files with Iran Human Rights’ November list of 281 children.
 
 | Record | 1 February | 3 February |
 |---|---:|---:|
 | People announced | 2,986 | 3,039 |
 | Rows below the header | 2,985 | 3,038 |
-| Names on the child list occurring once | 157 | 159 |
+| Names from the child list appearing once in the presidential file | 157 | 159 |
 | Names occurring more than once | 4 | 1 |
 | Names with no exact match | 120 | 121 |
 
-Of the 159 names, **156 occur once in both editions**, with identical six-digit endings. The fathers’ names agree in 82 pairs as written, in another 73 after standardising characters and spacing, and in the last pair after removing all spaces. Those fields connect the two state records. They are unavailable in the child list.
+The first file contained 161 distinct names from Iran Human Rights’ list. The revision contained 160. **Two disappeared and one appeared for the first time.**
 
-**Two other names appear in the first workbook and disappear from the revision.** Both are on the child lists of Iran Human Rights and HRANA. In each case two entries shared the last six ID digits. The revision dropped both pairs.
+Of the 159 names that appear once in the revision, **156 occur once in both editions**, with identical six-digit endings. The fathers’ names agree in 82 pairs as written, in another 73 after standardising characters and spacing, and in the last pair after removing all spaces. Those fields connect the two state records. They are unavailable in the child list.
 
-### The Martyrs Foundation visited a family before the first list appeared
-
-On 31 January the Martyrs Foundation in Tehran posted footage of officials visiting bereaved families. The article spells one name differently from the memorial portrait in the film. Pause at 2.80 seconds. **All 21 letters match a name in two rows of the 1 February list.** Both rows give the same last six ID digits. Only one gives the father’s name.
-
-The 3 February list contains neither the full name nor the six digits. Even the last four digits, which the Education Ministry [later said it was checking](municipal/README.md), appear nowhere in that file. What do the correction records say about the removal of the name?
-
-Teachers’ records identify a pupil. A photograph of a gravestone bearing the same father’s name gives dates that put him at 15. Iran Human Rights reports 17 and gives a date of death one day later. Both place him under 18. Compare the Foundation’s visit log and the civil register with the school records. The film’s embedded edit history identifies the source shot as MVI_0398.MP4, from 14.18 to 17.08 seconds. The confidential references include the film and the photograph.
-
-### A report of state gunfire preceded publication of the first list
-
-A report dated 29 January used the full name of the other pupil, reported to be 16, and said government forces shot him from behind on 9 January. That name appeared in the first file. A different name with a different father shared its last six ID digits. The revision kept neither name.
-
-On 5 February Hengaw gave a shorter surname and the same age, district, date and direction of fire. **It said the body was identified and collected at Kahrizak on 10 January.** The shorter name matches the beginning of only one full name in the first list and none in the revision. HRANA reports 8 January as the date of death. The accounts may share a source.
-
-Ask for the intake and release records for 10 January. Compare the body code and full national ID with both original entries. Which authorities investigated the shooting? The shared six digits give a clerk a reason to review the pair. They do not explain why both names disappeared.
-
-Sources for confidential review include the two presidential files, the 29 January account, Hengaw’s 5 February report and HRANA’s *The Crimson Winter*. The case references are held separately to protect the child’s identity.
-
-In [its 18 February reply to UN experts, PDF p. 3](https://spcommreports.ohchr.org/TMResultsBase/DownLoadFile?gId=39605#page=3), Iran denied that children’s deaths resulted from any government policy or practice. The same paragraph said the authorities had published every name. A record of who died, who fired and who investigated each death would let the Committee test both claims.
+**A separate check in Isfahan found a pupil missing from the first list.** Two January reports described his death. The revised list gives the same name. The father’s name agrees with a municipal record giving an age of 17. [Check the pupil and 12 other municipal matches](municipal/README.md)
 
 ## What the ages show
 
-Iran Human Rights gives a numerical age for 158 of the 159, including 122 aged 16 or 17 and 12 below 14. It lists one as a child without specifying an age. The group dates 149 of the 159 deaths to 8 or 9 January. These are the group’s records, including its dates. One other entry gives only the Persian month of Dey, which began in December.
+**A name match alone cannot establish a child’s age.** The presidential files give no ages. In [six collections](METHOD.md), we found records giving an adult age for 18 of the 159 names that appear once in the revised file. [Isfahan’s municipal records](municipal/README.md) give adult ages for two names, one already among the 18. The civil register could distinguish namesakes from conflicting reports about the same person.
+
+Iran Human Rights gives a numerical age for 158 of the 159, including 122 aged 16 or 17 and 12 below 14. It lists one as a child without specifying an age. The group dates 149 of the 159 deaths to 8 or 9 January. One other entry gives only the Persian month of Dey, which began in December.
 
 HRANA’s list of children also contains **82 of the 159 names**. For 49, the two organisations give the same province and day of death. Neither detail appears in the presidential spreadsheet. Iran Human Rights used government and other published lists, including HRANA’s. Agreement can reflect a shared source.
 
@@ -53,6 +61,30 @@ On [30 January, the chair of parliament’s education committee told ILNA](https
 In a [February interview with *Payam-e Ma*](https://payamema.ir/payam/147308), the teachers’ coordinating council spokesman said 100 names of children and adolescents on its list appeared on the government list. He did not identify the edition. On 23 February the [Education Ministry’s spokesman told ILNA](https://www.ilna.ir/fa/tiny/news-1755121) that the ministry’s figure of 22 covered pupils recognised as martyrs. Officials were still compiling the wider list. They checked the final four ID digits against the Sida school register and took reports from schools.
 
 [Which hospitals reported children’s pellet wounds?](../clinical-records/README.md#what-did-hospitals-report-about-children-with-pellet-wounds) The reporting rules Iran cited in answer 16(j) could identify cases that never reached the police through a family complaint.
+
+## How many children did security forces kill?
+
+The [UN Fact-Finding Mission found](https://documents.un.org/api/symbol/access?s=A/HRC/63/61&l=en&t=pdf#page=16) that security forces used lethal force against protesters and bystanders, including children, who posed no imminent threat of death or serious injury (paragraph 118). When [the head of Iran’s Legal Medicine Organization announced the toll of 3,117 on state TV](../classification/forensics/checks.md#why-the-other-numbers-cannot-supply-the-missing-breakdown), he said he lacked a breakdown for women and children.
+
+The UN Committee on the Rights of the Child [asked Iran for separate figures](../statement/children/README.md#irans-replies-to-the-committee-on-the-rights-of-the-child) on children killed by police and security officials during protests and children killed in armed conflict. For the January protests, Iran gave a death toll for all ages. For two wars, it reported 393 children killed through September 2026 and gave a breakdown by age.
+
+On 13 November, Iran told the Security Council that 254 children died in those wars. Ten days later, its statement to the UN Industrial Development Organization gave **623**. The Martyrs Foundation reported **623** that same day in a total that also covered the January unrest.
+
+<a href="../statement/children/README.md#which-deaths-did-iran-include-in-the-623"><img src="../statement/children/figures.jpg" width="620" alt="Security Council and UNIDO records show 254 and 623 children respectively. The Martyrs Foundation published 623 in a total that included January."></a>
+
+[Compare the three November records.](../statement/children/README.md#which-deaths-did-iran-include-in-the-623) How many children did each office count for each event?
+
+## Whose age did officials check?
+
+The Committee [asked how many children Iran recruited as combatants, including for patrols and checkpoints](patrols/README.md). In a 26 March television interview, a Tehran Revolutionary Guards official described teenagers volunteering for checkpoints and gave the minimum age for the campaign as twelve.
+
+<a href="patrols/README.md#what-the-guards-told-applicants"><img src="../exhibits/plate-17.jpg" width="680" alt="The UN Committee on the Rights of the Child asked Iran for figures on recruiting children for duties including patrols and checkpoints. Iran listed relief and cultural work. Its March Basij recruitment notice led with patrols and checkpoints."></a>
+
+Iran told the Committee that no child had joined the campaign in practice. [Its explanation](patrols/README.md#what-iran-told-the-committee) relied on the age of the registered owner of the phone number. The first and last names of volunteers were optional.
+
+<a href="patrols/README.md#what-iran-told-the-committee"><img src="../exhibits/plate-21.jpg" width="680" alt="Iran told the UN Committee on the Rights of the Child that children could not have joined its Basij campaign because they could not own SIM cards. In a separate reply on child internet safety, Iran explained how a child could use a family’s existing line."></a>
+
+[Iranian sources describe seven boys on patrol, at checkpoints or with Basij units.](patrols/README.md#seven-cases-relevant-to-the-requested-figures) Six accounts describe service before the March appeal. The Committee asked about three years of recruitment. Which duties did each boy perform? What do the orders and rosters for those three years show about recruitment as combatants?
 
 ## Did any pupils remain in detention on 17 February?
 

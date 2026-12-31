@@ -80,6 +80,12 @@ In the [Al Jazeera interview](https://www.youtube.com/watch?v=Hv_UNXMHpys&t=78s)
 
 [Page 18 of the UN report](https://digitallibrary.un.org/record/4110961/files/A_80_717--S_2026_363-EN.pdf#page=18) and [the January Persian edition](https://rome.mfa.gov.ir/files/italy/newsattachment/2026012615084889472648531.pdf#page=16) both carry the hidden label. The three pictures above come from the UN report and [pages 11 and 12 of the Foreign Ministry booklet](https://bern.mfa.ir/files/en337/Religious%20Sites.pdf#page=11). [Inspect the metadata and the two locations](photographs/README.md).
 
+## Three photographs of damage were already in print in 2022
+
+<a href="photographs/book/README.md"><img src="photographs/book/comparison.jpg" width="620" alt="Photographs published by DW Persian, The Independent and CNN in 2022 beside the three images in the Foreign Ministry’s book on January 2026."></a>
+
+The [Foreign Ministry’s separate book](photographs/book/README.md) prints these three photographs seven times. Only the street fire also appears in [the report Iran sent to the UN](photographs/README.md#e20-the-street-fire-was-pictured-in-2022).
+
 ## Iran omitted every reference to the protests when quoting the UN Mission
 
 <a href="statement/README.md"><img src="exhibits/plate-14.jpg" width="680" alt="In a report to the UN Security Council, Iran’s Foreign Ministry quoted UN investigators condemning US and Israeli airstrikes on Iran. The ministry left out all three paragraphs in which the UN investigators mentioned Iran’s protests."></a>
@@ -87,6 +93,12 @@ In the [Al Jazeera interview](https://www.youtube.com/watch?v=Hv_UNXMHpys&t=78s)
 [UN Mission, 4 March](https://www.ohchr.org/en/press-releases/2026/03/statement-independent-international-fact-finding-mission-islamic-republic), [Iran’s report, page 654](https://digitallibrary.un.org/record/4125016/files/S_2026_637-EN.pdf#page=654) and [the two cuts in the printed text](statement/record.md).
 
 The Mission also published the missing paragraph about the crackdown [in March, four months before Iran’s report](https://digitallibrary.un.org/record/4119520/files/A_HRC_61_60-EN.pdf#page=19). The second, longer cut bears an ellipsis. It also removes criticism of military action by several parties.
+
+## Iran gave different child death tolls for the same wars
+
+<a href="statement/children/README.md#which-deaths-did-iran-include-in-the-623"><img src="statement/children/figures.jpg" width="620" alt="Security Council and UNIDO records show 254 and 623 children respectively. The Martyrs Foundation published 623 in a total that included January."></a>
+
+The Committee asked [separate questions about deaths in the protests and in armed conflict](statement/children/README.md#irans-replies-to-the-committee-on-the-rights-of-the-child). Which events did the [two counts of 623](statement/children/README.md#which-deaths-did-iran-include-in-the-623) include?
 
 ## What the Guards told applicants aged twelve and up
 

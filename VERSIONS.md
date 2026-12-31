@@ -69,12 +69,20 @@ Match the SHA-256 of the file as received, before opening and resaving it. A mat
 | 21 February statement, publisher’s embedded text, JSON | `d94dd0ac54c5f2dfc6341dcc293caad40a6ce279a72023469f45f3d1133144cc` |
 | Iran’s March note, A/HRC/61/G/2, p. 2 | `e4f17fc24d8ab30e2de421e877b0b643d1165a7fc97263222bbfc5f76dec6bc1` |
 | Iran’s 47-page report, A/80/717–S/2026/363, English | `6a0ab8e03b3e93d9140ea40e8b37da9dbb9048a3ab31be37f32b4d72e39c3cb8` |
-| Iran’s November reply, CRC/C/IRN/RQ/5-6, para. 99 | `a0fc9bf557dc50d2afc9964774d40a39a487e4959de5a565d1c68a259a4251ca` |
-| Annexes to that reply, section 13, Word file | `bcc93daa49f90171a7b5ad07937fbde56fcb81c47c14be2fdddcbb5a3de6ce46` |
+| Iran’s November reply, CRC/C/IRN/RQ/5-6, paras. 99, 103 and 106 | `a0fc9bf557dc50d2afc9964774d40a39a487e4959de5a565d1c68a259a4251ca` |
+| [Security Council, 13 November, S/PV.10271, p. 24](https://documents.un.org/doc/undoc/pro/n26/299/37/pdf/n2629937.pdf#page=24) | `dd101e529c9582d8ef0f92d375e02e840984f63db2a44f535c4354bd3e7a6996` |
+| [Iran’s written statement to UNIDO, November, pp. 3–4](https://downloads.unido.org/ot/43/60/43603746/Iran%20%28Islamic%20Republic%20of%29%20item%2003.pdf#page=3) | `52f395e243a2b637b96432ff46be90c72df320dd9f3c7ff16eea9e95c8de64de` |
+| Annexes to CRC/C/IRN/RQ/5-6, section 13, Word file | `bcc93daa49f90171a7b5ad07937fbde56fcb81c47c14be2fdddcbb5a3de6ce46` |
 | Second reply, CRC/C/OPSC/IRN/RQ/1, para. 50 | `0b87f1786e1a5f8be955877e8ec50e0644d1e7805d9f63f87801dababfa37610` |
+
+The [photograph register](photographs/book/sources.csv) gives the file fingerprints of both embassy copies of the January book and the seven press images used in the comparison.
 
 The [Rome embassy notices and their attachments](photographs/editions/evidence.md) and [Iran’s annual mortality table](classification/forensics/README.md#the-annual-record) have separate records for the web pages and the files. If the page fails, use the file name and digest to identify the edition.
 
 [Other source files and passages](register/SOURCES.md) · [Reproduce the comparisons](register/README.md#recompute-the-national-figures-from-authorized-copies)
 
 The source files include names, identity numbers and records about children. Investigators can request the relevant originals, extracts and capture records through a secure channel. Please specify the document, programme and time or archive date. The [case comparisons](register/README.md) here use aggregate results.
+
+## Checking the first edition of this investigation
+
+The [first edition](https://github.com/ericligit05/iran-misled-the-un-on-january-2026-killings/tree/ef3bf46895acb71cfc8e9a487f04a4f74ee709dd) retains its original files and checksum list. To check an earlier download, use the `SHA256SUMS` file that came with that edition. Each subsequent edition has its own list.

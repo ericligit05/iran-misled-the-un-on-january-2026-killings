@@ -35,6 +35,7 @@ A checksum tests whether a file has changed since the manifest was made. It cann
 | Repeated IDs, names lost and state recognition | [Martyrs Foundation notices](register/memorials/README.md), [Two different people with a shared ending](register/local/README.md) |
 | The two formats of the 3 February list | [Recheck every PDF field](register/README.md#the-government-pdf-and-spreadsheet-give-the-same-3038-entries) |
 | An interview in the Mission’s report | [Compare 798 sound intervals and 152 image samples](broadcasts/recovery/METHOD.md) |
+| Three photographs from 2022 | [Compare the news photographs with the Ministry’s two copies and the UN report](photographs/book/README.md#reproduce-the-comparison) |
 | The foreign minister’s figures | [IRIB’s recorded qualification](classification/690.md), [Graphics and film frames](photographs/minister/SOURCES.md) |
 | Statements on deaths among passers-by | [State Security Council interview and publication times](classification/timing/README.md) |
 | Police orders and the risk to spectators | [Bojnurd sermon and state broadcasts](command/bystanders/README.md) |

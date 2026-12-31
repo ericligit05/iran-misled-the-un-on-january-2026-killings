@@ -48,13 +48,17 @@ The UN PDF itself carries both locations. Page 18, structure object 413, attache
 
 [Page 19](https://digitallibrary.un.org/record/4110961/files/A_80_717--S_2026_363-EN.pdf#page=19) places a street fire above figures for firefighting operations on 8 and 9 January. Compare the foreground car, the signpost and the line of people with the [wider image](https://static.dw.com/image/63186428_605.jpg) credited to NNSRoj and published by [DW Persian on 20 September 2022](https://www.dw.com/fa-ir/a-63187405). [Tasnim, 11 January 2023](https://www.tasnimnews.ir/fa/news/1401/10/21/2835372/), had already used [the narrower crop](https://newsmedia.tasnimmedia.com/Tasnim/Uploaded/Image/1401/10/21/1401102112005439426821944.jpg). The UN page dates the operations. It gives no date for the photograph, which cannot document those two nights. The operational figures require the dispatch logs.
 
+In a separate [book on January 2026](book/README.md), the Ministry used this image four times. A car in smoke and a burning motorcycle bring the total to **seven appearances of three photographs from 2022**. All three appear in the collection the Ministry introduces on printed page 142.
+
+[Compare all three pairs and check the two copies of the book](book/README.md).
+
 ## The pictures behind the foreign minister’s figures
 
 [Compare the damage panels with the earlier photographs](minister/README.md). An IRNA film illustrates a claim of damage to 200 schools with an image of a torn advertisement. The wider view locates it on a footbridge. The source photographs test what the video shows. Site records would be needed to verify the damage figures.
 
 ## Reproduction
 
-The [comparison table](comparisons.csv) includes every equal-dimension pairing between embedded images in the UN report and each of the two ministry PDFs, including poor matches. The three corresponding booklet images differ on average by 0.0765, 0.2283 and 0.0706 intensity levels per channel on a scale of 0 to 255. The closest other same-size booklet comparison is 57.1896. This test does not identify crops, changes of scale or photographs omitted from the booklets. The street-fire comparison with press images is visual. The separate Kerman test locates the crop used in the gun photograph.
+The [comparison table](comparisons.csv) includes every equal-dimension pairing between embedded images in the UN report and each of the two ministry PDFs, including poor matches. The three corresponding booklet images differ on average by 0.0765, 0.2283 and 0.0706 intensity levels per channel on a scale of 0 to 255. The closest other same-size booklet comparison is 57.1896. This test does not identify crops, changes of scale or photographs omitted from the booklets. A [separate comparison of the street fire with press photographs](book/README.md#how-to-check-the-photographs) tests for changes of scale and crop. The separate Kerman test locates the crop used in the gun photograph.
 
 The [script](compare.py) traces the PDF figure tags through marked content to image objects 90 and 64 in the report and booklet respectively. It also resolves the Persian description through relationship `rId29` in the Word edition to `word/media/image12.jpeg`, then compares that file with the upper photograph on page 18. See the [source register](sources.csv) for editions, locations and [digests](originals.sha256). The preserved ministry PDFs are available for investigative review if the embassy servers do not respond. The [source pages](pages.pdf) reproduce the comparisons without requiring live access.
 

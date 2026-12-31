@@ -69,7 +69,7 @@ The three-year question extends beyond that campaign. Obtain the national plan a
 
 **March, regular checkpoint duty in Tehran.** On 20 March, six days before Nadali’s broadcast, *Mashregh* reported that a 17-year-old had died at a checkpoint. In September his father told *Navid-e Shahed* that his son regularly stood checkpoint duty as a Basij volunteer. The two publications give the same full name and age.
 
-**March, a Basij athlete on checkpoint duty.** On 21 April *Navid-e Shahed* reported that a 16-year-old Basij athlete died “while serving at the checkpoint”. *Hamshahri* called him 17. His father gave a birth date of 20 April 2009, which puts him at 16 in March, and described his regular trips to a checkpoint.
+**March, a Basij athlete on checkpoint duty.** On 21 April *Navid-e Shahed* reported that a 16-year-old Basij athlete died “while serving at the checkpoint”. *Hamshahri* called him 17. His father gave a birth date of 20 April 2009, which puts him at 16 in March. He described his son going to the checkpoint after breaking his fast. The account dates the death to 20 Esfand (11 March), more than two weeks before the 26 March broadcast.
 
 **March, motorcycle patrols and a checkpoint.** On 19 March *Javan* reported the funeral of a 17-year-old who died in an attack on a mosque checkpoint. In July his mother described taking him to the checkpoint on an earlier occasion and said he had patrolled by motorcycle before the war. The two reports identify the same boy and base.
 

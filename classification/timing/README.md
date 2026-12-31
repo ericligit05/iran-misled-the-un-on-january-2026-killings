@@ -31,6 +31,14 @@ The totals could be final while some classifications remained open. Investigator
 
 In its [written statement to the Human Rights Council on 23 January](https://hrcmeetingsold.ohchr.org/HRCSessions/HRCDocuments/93/OTH/93_18842618_5e2e9b05-84b9-417b-a755-6dfe937bfe94.docx), Iran said that terrorist operations had killed those 2,427 people. [UN Geneva recorded the same attribution](https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact). On [6 December](https://president.ir/fa/167048) the President said the martyrs included nearly 2,000 **passers-by and ordinary people combined**. How many passers-by did Iran’s own forces kill? Neither statement answers that question.
 
+## How many security personnel died?
+
+At the [23 January Human Rights Council session](https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/human-rights-council-adopts-resolution-extending-mandates-fact), the Fact-Finding Mission’s chair said the Iranian government claimed that **at least 300** members of the security forces had died. In [note 9 to paragraph 28 of its September report](https://documents.un.org/api/symbol/access?s=A/HRC/63/61&l=en&t=pdf#page=5), the Mission said Iran had yet to provide specific figures for security personnel killed or injured.
+
+On [20 February, at 46:12–47:01 on *Morning Joe*](https://archive.org/details/MSNOW_20260220_110000_Morning_Joe/start/2700/end/2880), the foreign minister gave the toll of 3,117 for “those three days” and counted **200** police and security personnel among the dead. On [6 December, President Pezeshkian](https://president.ir/fa/167048) put the number of security personnel killed at **more than 500**. In an [interview published on 30 December, at 27:43–28:02](https://www.youtube.com/watch?v=GNKsJULyyY4&t=1663s), a presidential official estimated **500 to 600** security and public order personnel.
+
+Which days and services did each count cover? A daily count for each service, including the police, Revolutionary Guards and Basij, would allow comparison with the national list and the Foundation’s decisions.
+
 ## Did the Foundation change its count?
 
 On [6 December](https://president.ir/fa/167048), Pezeshkian said the government had put recognition of **more than 2,500** of the dead as martyrs on its agenda. His words were «اطلاق عنوان شهید به بیش از 2500 نفر از جان‌باختگان این وقایع را در دستور کار قرار داد». He described a proposal. In January the Foundation had already announced **2,427**.
