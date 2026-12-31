@@ -1,0 +1,167 @@
+{
+  "distinct_local_strings": 111,
+  "first": 2985,
+  "groups": {
+    "AD": {
+      "both": 1,
+      "first_only": 0,
+      "neither": 1,
+      "nonunique": 0,
+      "revision_only": 1,
+      "total": 3
+    },
+    "AJ": {
+      "both": 0,
+      "first_only": 0,
+      "neither": 2,
+      "nonunique": 0,
+      "revision_only": 1,
+      "total": 3
+    },
+    "EA": {
+      "both": 4,
+      "first_only": 0,
+      "neither": 2,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 6
+    },
+    "FD": {
+      "both": 1,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 0,
+      "revision_only": 1,
+      "total": 2
+    },
+    "GD": {
+      "both": 3,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 1,
+      "revision_only": 0,
+      "total": 3
+    },
+    "ID": {
+      "both": 2,
+      "first_only": 0,
+      "neither": 4,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 6
+    },
+    "IS": {
+      "both": 5,
+      "first_only": 0,
+      "neither": 2,
+      "nonunique": 0,
+      "revision_only": 1,
+      "total": 8
+    },
+    "KF": {
+      "both": 3,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 3
+    },
+    "KN": {
+      "both": 7,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 7
+    },
+    "KR": {
+      "both": 6,
+      "first_only": 0,
+      "neither": 2,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 8
+    },
+    "MA": {
+      "both": 7,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 1,
+      "revision_only": 0,
+      "total": 7
+    },
+    "PA": {
+      "both": 16,
+      "first_only": 0,
+      "neither": 9,
+      "nonunique": 1,
+      "revision_only": 3,
+      "total": 28
+    },
+    "QD": {
+      "both": 7,
+      "first_only": 1,
+      "neither": 2,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 10
+    },
+    "QJ": {
+      "both": 10,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 10
+    },
+    "RA": {
+      "both": 3,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 3
+    },
+    "RB": {
+      "both": 2,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 2
+    },
+    "TC": {
+      "both": 2,
+      "first_only": 1,
+      "neither": 2,
+      "nonunique": 1,
+      "revision_only": 0,
+      "total": 5
+    },
+    "TM": {
+      "both": 5,
+      "first_only": 0,
+      "neither": 0,
+      "nonunique": 0,
+      "revision_only": 0,
+      "total": 5
+    }
+  },
+  "local_mentions": 119,
+  "lost_rows": 25,
+  "lost_rows_with_string": 3,
+  "lost_suffixes": 12,
+  "new_rows_with_string": 8,
+  "new_suffixes": 97,
+  "revised": 3038,
+  "revision_only_matching_renderings": 7,
+  "totals": {
+    "both": 84,
+    "first_only": 2,
+    "neither": 26,
+    "revision_only": 7
+  },
+  "unmatched_prefix_block": 3,
+  "unmatched_prefix_first": 11,
+  "unmatched_prefix_revision": 14
+}

@@ -1,0 +1,561 @@
+{
+  "agreement": [
+    [
+      "edited",
+      5,
+      false,
+      true,
+      3
+    ],
+    [
+      "edited",
+      6,
+      false,
+      true,
+      2
+    ],
+    [
+      "exact",
+      5,
+      false,
+      true,
+      5
+    ],
+    [
+      "exact",
+      5,
+      true,
+      false,
+      4
+    ],
+    [
+      "exact",
+      6,
+      false,
+      true,
+      6
+    ],
+    [
+      "retained",
+      0,
+      false,
+      false,
+      8
+    ],
+    [
+      "retained",
+      0,
+      false,
+      true,
+      69
+    ],
+    [
+      "retained",
+      0,
+      true,
+      false,
+      29
+    ],
+    [
+      "retained",
+      1,
+      false,
+      false,
+      2
+    ],
+    [
+      "retained",
+      1,
+      false,
+      true,
+      1
+    ],
+    [
+      "retained",
+      1,
+      true,
+      false,
+      1
+    ],
+    [
+      "retained",
+      2,
+      true,
+      false,
+      1
+    ],
+    [
+      "retained",
+      6,
+      false,
+      true,
+      1
+    ],
+    [
+      "short",
+      5,
+      false,
+      false,
+      1
+    ],
+    [
+      "short",
+      5,
+      true,
+      false,
+      1
+    ],
+    [
+      "short",
+      6,
+      false,
+      true,
+      2
+    ]
+  ],
+  "blind": {
+    "ignore_father": [
+      [
+        "new",
+        5,
+        9
+      ],
+      [
+        "new",
+        6,
+        6
+      ],
+      [
+        "retained",
+        0,
+        66
+      ],
+      [
+        "retained",
+        1,
+        4
+      ],
+      [
+        "retained",
+        2,
+        1
+      ],
+      [
+        "retained",
+        6,
+        1
+      ]
+    ],
+    "literal_words": [
+      [
+        "new",
+        5,
+        7
+      ],
+      [
+        "new",
+        6,
+        4
+      ],
+      [
+        "retained",
+        0,
+        44
+      ],
+      [
+        "retained",
+        1,
+        2
+      ],
+      [
+        "retained",
+        2,
+        1
+      ],
+      [
+        "retained",
+        6,
+        1
+      ]
+    ],
+    "minimal": [
+      [
+        "new",
+        5,
+        9
+      ],
+      [
+        "new",
+        6,
+        6
+      ],
+      [
+        "retained",
+        0,
+        64
+      ],
+      [
+        "retained",
+        1,
+        4
+      ],
+      [
+        "retained",
+        2,
+        1
+      ],
+      [
+        "retained",
+        6,
+        1
+      ]
+    ],
+    "normalized": [
+      [
+        "new",
+        5,
+        9
+      ],
+      [
+        "new",
+        6,
+        6
+      ],
+      [
+        "retained",
+        0,
+        64
+      ],
+      [
+        "retained",
+        1,
+        4
+      ],
+      [
+        "retained",
+        2,
+        1
+      ],
+      [
+        "retained",
+        6,
+        1
+      ]
+    ]
+  },
+  "counties": {
+    "Anzali": {
+      "both": 8
+    },
+    "Astaneh": {
+      "both": 7,
+      "full": 2,
+      "unmatched": 2
+    },
+    "Khomam": {
+      "both": 2,
+      "overlap": 3
+    },
+    "Lahijan": {
+      "both": 14,
+      "full": 3,
+      "unmatched": 3
+    },
+    "Langarud": {
+      "both": 4
+    },
+    "Rasht": {
+      "both": 45,
+      "full": 13,
+      "revised_only": 19,
+      "short": 2,
+      "unmatched": 15
+    },
+    "Rezvanshahr": {
+      "both": 3
+    },
+    "Rudbar": {
+      "both": 14,
+      "open": 1,
+      "partial": 10,
+      "unmatched": 10
+    },
+    "Rudsar": {
+      "both": 8,
+      "partial": 2,
+      "revised_only": 1,
+      "unmatched": 2
+    },
+    "Shaft": {
+      "both": 10,
+      "first_only": 1,
+      "open": 1,
+      "partial": 1,
+      "revised_only": 4,
+      "unmatched": 1
+    }
+  },
+  "failed_full_checks": 4,
+  "four_digit": [
+    [
+      "full_valid",
+      "new",
+      11,
+      0,
+      0,
+      3
+    ],
+    [
+      "full_valid",
+      "retained",
+      42,
+      40,
+      41,
+      42
+    ],
+    [
+      "ignore_father",
+      "new",
+      15,
+      0,
+      0,
+      5
+    ],
+    [
+      "ignore_father",
+      "retained",
+      72,
+      66,
+      68,
+      70
+    ],
+    [
+      "literal_words",
+      "new",
+      11,
+      0,
+      0,
+      4
+    ],
+    [
+      "literal_words",
+      "retained",
+      48,
+      44,
+      45,
+      46
+    ],
+    [
+      "minimal",
+      "new",
+      15,
+      0,
+      0,
+      5
+    ],
+    [
+      "minimal",
+      "retained",
+      70,
+      64,
+      66,
+      68
+    ],
+    [
+      "normalized",
+      "new",
+      15,
+      0,
+      0,
+      5
+    ],
+    [
+      "normalized",
+      "retained",
+      70,
+      64,
+      66,
+      68
+    ],
+    [
+      "rasht",
+      "new",
+      11,
+      0,
+      0,
+      3
+    ],
+    [
+      "rasht",
+      "retained",
+      28,
+      25,
+      27,
+      28
+    ],
+    [
+      "same_sources",
+      "new",
+      15,
+      0,
+      0,
+      5
+    ],
+    [
+      "same_sources",
+      "retained",
+      37,
+      33,
+      35,
+      36
+    ]
+  ],
+  "national": {
+    "density": [
+      5,
+      97
+    ],
+    "earlier_pair": 1,
+    "gaps": [
+      [
+        1,
+        92
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "lost_distinct_names": 19,
+    "lost_key_and_name": 25,
+    "most_per_name_four": 1,
+    "new_endings_contiguous": true,
+    "new_only_style": 95,
+    "pairs_repeated_in_revision": 1,
+    "repeated_four": 394,
+    "rows_with_repeated_four": 824,
+    "transitions": [
+      [
+        0,
+        1,
+        97
+      ],
+      [
+        1,
+        1,
+        2922
+      ],
+      [
+        2,
+        0,
+        11
+      ],
+      [
+        2,
+        1,
+        19
+      ],
+      [
+        3,
+        0,
+        1
+      ]
+    ]
+  },
+  "screen": {
+    "checksum_pass": 113,
+    "full_unmatched": 18,
+    "masked": 2,
+    "masked_pass": 6,
+    "neither": 27,
+    "no_six": 43,
+    "prefix": 2,
+    "small_edit": 5
+  },
+  "sensitivity": [
+    [
+      "full",
+      2,
+      4,
+      0,
+      false,
+      1
+    ],
+    [
+      "full",
+      3,
+      4,
+      0,
+      false,
+      1
+    ],
+    [
+      "full",
+      3,
+      4,
+      4,
+      false,
+      1
+    ],
+    [
+      "full",
+      4,
+      4,
+      0,
+      false,
+      9
+    ],
+    [
+      "full",
+      4,
+      4,
+      4,
+      false,
+      5
+    ],
+    [
+      "full",
+      4,
+      4,
+      5,
+      false,
+      1
+    ],
+    [
+      "partial",
+      3,
+      4,
+      0,
+      false,
+      2
+    ],
+    [
+      "partial",
+      4,
+      4,
+      0,
+      false,
+      8
+    ],
+    [
+      "partial",
+      4,
+      4,
+      4,
+      false,
+      3
+    ],
+    [
+      "short",
+      4,
+      4,
+      0,
+      false,
+      2
+    ]
+  ]
+}

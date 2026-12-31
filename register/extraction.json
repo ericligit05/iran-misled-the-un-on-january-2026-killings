@@ -1,0 +1,79 @@
+{
+  "all_new": {
+    "cannot_rearrange": 10,
+    "matched_names": 11,
+    "missing_nonzero_digit": 9,
+    "same_ending": 0
+  },
+  "all_retained": {
+    "cannot_rearrange": 2,
+    "matched_names": 42,
+    "missing_nonzero_digit": 1,
+    "same_ending": 40
+  },
+  "check_digit_passes": 107,
+  "contiguous_hits": 0,
+  "contiguous_selections": 1092,
+  "full_fields": 111,
+  "incomplete_name_rows": 4,
+  "new_incomplete_name_rows": 0,
+  "new_values": 97,
+  "ordered_hits": 0,
+  "ordered_selections": 31770,
+  "quality": {
+    "complete": {
+      "new_agreements": 0,
+      "new_pairs": 11,
+      "retained_agreements": 39,
+      "retained_pairs": 39
+    },
+    "failed_check_digit": {
+      "new_agreements": 0,
+      "new_pairs": 0,
+      "retained_agreements": 1,
+      "retained_pairs": 3
+    },
+    "incomplete_name_fields": {
+      "new_agreements": 0,
+      "new_pairs": 0,
+      "retained_agreements": 0,
+      "retained_pairs": 1
+    },
+    "partial": {
+      "new_agreements": 0,
+      "new_pairs": 4,
+      "retained_agreements": 23,
+      "retained_pairs": 25
+    },
+    "repeated": {
+      "new_agreements": 0,
+      "new_pairs": 0,
+      "retained_agreements": 1,
+      "retained_pairs": 2
+    }
+  },
+  "rasht_complete_new": {
+    "cannot_rearrange": 10,
+    "matched_names": 11,
+    "missing_nonzero_digit": 9,
+    "same_ending": 0
+  },
+  "rasht_complete_retained": {
+    "cannot_rearrange": 0,
+    "matched_names": 21,
+    "missing_nonzero_digit": 0,
+    "same_ending": 21
+  },
+  "rasht_new": {
+    "cannot_rearrange": 10,
+    "matched_names": 11,
+    "missing_nonzero_digit": 9,
+    "same_ending": 0
+  },
+  "rasht_retained": {
+    "cannot_rearrange": 1,
+    "matched_names": 22,
+    "missing_nonzero_digit": 0,
+    "same_ending": 21
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "county_rows": 178,
+  "rows_with_digits": 171,
+  "shared_last_four_rows": 824,
+  "shared_last_four_endings": 394,
+  "distinct_name_plus_four": 3038,
+  "new": {
+    "rows": 15,
+    "agreements": 0,
+    "agree_last_four": 0,
+    "mismatches_at_least_five": 15,
+    "unique_last_four_other_name": 4,
+    "absent_last_four": 10,
+    "shared_last_four": 1,
+    "rasht": 11,
+    "rasht_agreements": 0
+  },
+  "retained": {
+    "rows": 70,
+    "agreements": 64,
+    "agree_last_four": 66,
+    "mismatches_at_least_five": 1,
+    "unique_last_four_other_name": 2,
+    "absent_last_four": 2,
+    "shared_last_four": 19,
+    "rasht": 28,
+    "rasht_agreements": 25
+  },
+  "longest_new_sequence": {
+    "endings": 55,
+    "rows_checked": 12,
+    "six_digits_available": 10,
+    "five_digits_available": 2,
+    "agreements": 0,
+    "mismatches_at_least_five": 12
+  },
+  "two_longest_sequences": {
+    "sizes": [
+      55,
+      29
+    ],
+    "endings": 84,
+    "rows_checked": 15,
+    "by_county": {
+      "Rasht": 11,
+      "Rudsar": 1,
+      "Shaft": 3
+    }
+  }
+}

@@ -1,0 +1,4 @@
+beautifulsoup4==4.15.0
+lxml==6.2.1
+rapidfuzz==4.0.1
+xlrd==2.0.2

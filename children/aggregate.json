@@ -1,0 +1,55 @@
+{
+  "primary": {
+    "age_16_or_17": 122,
+    "age_below_14": 12,
+    "also_fold_spelling": 169,
+    "category_only": 1,
+    "first": {
+      "multiple": 4,
+      "none": 120,
+      "unique": 157
+    },
+    "jan_8_or_9": 149,
+    "numerical_age": 158,
+    "omit_parentheses": 167,
+    "only_first": 2,
+    "only_revised": 1,
+    "preserve_spaces": 116,
+    "revised": {
+      "multiple": 1,
+      "none": 121,
+      "unique": 159
+    },
+    "same_parent_suffix": 156,
+    "swap": {
+      "altered": 24680,
+      "unique_hits": 407
+    },
+    "unique_in_both": 156
+  },
+  "screen": {
+    "adult": 18,
+    "area": 73,
+    "both": 49,
+    "both_without_adult": 49,
+    "conflict_free": 141,
+    "day": 52,
+    "hra": 82,
+    "hra_without_adult": 79,
+    "n": 159,
+    "priority": 37,
+    "priority_numeric": 25,
+    "revision": {
+      "affected_endings": 2,
+      "affected_names_retained": 0,
+      "affected_rows": 4,
+      "lost_also_hrana": 2,
+      "lost_names": 2,
+      "lost_rows": 3,
+      "surviving_endings": 0
+    },
+    "second": 112,
+    "second_without_adult": 103,
+    "strict": 41
+  }
+}
